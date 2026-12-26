@@ -1,4 +1,4 @@
-# My osu! skins
+# My osu! skins (click the pic to download !)
 
 ## ejinomoto mix
 
